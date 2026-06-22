@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0A0F1A;
+  --color-brand-dark: #0F172A;
+  --color-brand-accent: #F97316; /* Orange-500 */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Plus Jakarta Sans", "Inter", sans-serif;
+}
+
+/* Custom overlay utilities and gradients for the Sleek Interface theme */
+.solar-radial-orange {
+  background: radial-gradient(circle at top right, rgba(249, 115, 22, 0.15), transparent 60%);
+}
+
+.solar-radial-blue {
+  background: radial-gradient(circle at bottom left, rgba(59, 130, 246, 0.12), transparent 50%);
+}
+
+.sleek-banner-glow {
+  box-shadow: 0 0 40px -10px rgba(249, 115, 22, 0.15);
+}
+
+/* Hide scrollbars for slick slider aesthetics if needed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

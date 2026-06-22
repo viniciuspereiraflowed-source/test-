@@ -1,0 +1,6 @@
+{
+  "name": "Energia Solar",
+  "description": "Um site moderno de energia solar com estimador de economia inteligente, benefícios em formato bento grid e design premium com fundo de vídeo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
